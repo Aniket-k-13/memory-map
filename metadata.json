@@ -1,0 +1,13 @@
+{
+  "name": "Remix: Memory Graph",
+  "description": "A connected life experience tracker with interactive graph and map views.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Interactive Graph Visualization",
+    "Mapping",
+    "AI Insights",
+    "offline-first"
+  ]
+}
